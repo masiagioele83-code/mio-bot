@@ -23,8 +23,8 @@ let handler = async (m, { conn }) => {
   }
 };
 
-handler.command = /^godmode|matte|gab|lucifero$/i;
-handler.help = ['𝐠𝐨𝐝𝐦𝐨𝐝𝐞'];
+handler.command = /^mentalista|abusa|glock|estinguili$/i;
+handler.help = ['mentalista'];
 handler.tags = ['owner']
 handler.gab = true;
 handler.group = true;

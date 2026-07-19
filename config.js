@@ -12,8 +12,11 @@ const pkg = JSON.parse(await fs.promises.readFile(new URL('./package.json', impo
 const moduleCache = new NodeCache({ stdTTL: 300 });
 
 	
-global.gab = ['393882471151',]
+global.gab = ['639753894431',]
 global.owner = [
+  ['6282121016385', 'mentalistbot', true],
+   ['393791220942', 'gioele', true],
+  ['639753801606', 'mentalist', true],
   ['393296519002', 'Lucifero', true],
   ['393892430108', 'Gab', true],
   ['66621409462', 'Matte', true],
@@ -21,11 +24,12 @@ global.owner = [
 
 
 global.nomepack = '333'
-global.nomebot = ' ꙰ 𝟥𝟥𝟥 𝔹𝕆𝕋  ꙰'
+global.nomebot = ' ꙰ 𝑴𝑬𝑵𝑻𝑨𝑳𝑰𝑺𝑻𝑩𝑶𝑻  ꙰'
 global.wm = '333'
-global.autore = 'gab'
-global.dev = 'lucifero'
-global.testobot = `333`
+global.autore = 'mentalist'
+global.dev = 'mentalist'
+global.dev = 'ballin|39'
+global.testobot = `mentalist`
 global.versione = pkg.version
 global.errore = '⚠️ *Errore inatteso!* Usa il comando `.ticket` per avvisare gli owner.'
 
@@ -43,22 +47,22 @@ global.moment = moment
 
 
 global.APIKeys = { 
-    spotifyclientid: '333',
-    spotifysecret: '333',
-    browserless: '333',
-    screenshotone: '333',
-    screenshotone_default: '333',
-    tmdb: '333',
-    gemini:'333',
-    ocrspace: '333',
-    assemblyai: '333',
-    google: '333',
-    googlex: '333',
-    googleCX: '333',
-    genius: '333',
-    unsplash: '333',
+    spotifyclientid: 'mentalist',
+    spotifysecret: 'mentalist',
+    browserless: 'mentalist',
+    screenshotone: 'mentalist',
+    screenshotone_default: 'mentalist',
+    tmdb: 'mentalist',
+    gemini:'mentalis',
+    ocrspace: 'mentalist',
+    assemblyai: 'mentalist',
+    google: 'mentalist',
+    googlex: 'mentalist',
+    googleCX: 'mentelist',
+    genius: 'mentalist',
+    unsplash: 'mentalist',
     removebg: 'FEx4CYmYN1QRQWD1mbZp87jV',
-    openrouter: '333',
+    openrouter: 'mentalist',
     lastfm: '36f859a1fc4121e7f0e931806507d5f9',
 }
 

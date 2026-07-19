@@ -244,7 +244,7 @@ if (!global.cacheListenersSet && global.conn) {
 
 
 
-                const text = `*👋 Ciao a tutti membri di ${groupName}*\n\n*🤖 Sono 333 bot* — un bot italiano sviluppato da *Gab* e *Lucifero*, con oltre *300 comandi*.\n\n*✅ Ora sono operativo in questo gruppo.*\n\n*👉 Per iniziare:* digita *'.menu'* per visualizzare la lista completa dei comandi.\n\n*🔗 Il nostro canale per aggiornamenti:* https://whatsapp.com/channel/0029VauhQviCsU9Ibrwlkb0h\n\n*🛠️ Supporto:* per qualsiasi problema o info potete entrare nel gruppo supporto: https://chat.whatsapp.com/KADhiii0aHS1DnX6rL5PRE?mode=gi_t`;
+                const text = `*👋 Ciao a tutti membri di ${groupName}*\n\n*🤖 Sono mentalistbot* — un bot italiano sviluppato da mentlist con oltre *300 comandi*.\n\n*✅ Ora sono operativo in questo gruppo.*\n\n*👉 Per iniziare:* digita *'.menu'* per visualizzare la lista completa dei comandi.\n\n*🔗 Il nostro canale per aggiornamenti:* https://whatsapp.com/channel/0029VauhQviCsU9Ibrwlkb0h\n\n*🛠️ Supporto:* per qualsiasi problema o info potete entrare nel gruppo supporto: https://chat.whatsapp.com/KADhiii0aHS1DnX6rL5PRE?mode=gi_t`;
                 await conn.sendMessage(update.id, {
                     text
                 }).catch(() => {});

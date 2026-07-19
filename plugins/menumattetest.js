@@ -3,8 +3,8 @@ let handler = async (m, { conn }) => {
 
   await conn.sendMessage(m.chat, {
     image: { url: imageUrl },
-    caption: `🤖 *333BOT*\nMessaggio con pulsanti og\n\nayo`,
-    footer: `© 333Bot`,
+    caption: `🤖 *𝑴𝑬𝑵𝑻𝑨𝑳𝑰𝑺𝑻𝑩𝑶𝑻*\nMessaggio con pulsanti og\n\nayo`,
+    footer: `© 𝑴𝑬𝑵𝑻𝑨𝑳𝑰𝑺𝑻𝑩𝑶𝑻`,
     templateButtons: [
       { index: 1, quickReplyButton: { displayText: '📡 Menu', id: '.menu' } },
       { index: 2, quickReplyButton: { displayText: '👤 Profilo', id: '.profilo' } }

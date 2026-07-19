@@ -280,7 +280,7 @@ const handler = async (m, { conn, args, usedPrefix, command, isOwner }) => {
             const message = users.map((v, index) => `• 「 ${index + 1} 」\n📎 Wa.me/${v.user.id.split(':')[0]}?text=${usedPrefix}333bot\n👤 Utente: ${v.user.name || 'Sub-Bot'}\n🕑 Online: ${v.uptime ? convertiMsInGiorniOreMinutiSecondi(Date.now() - v.uptime) : 'Sconosciuto'}`).join('\n\n__________________________\n\n')
             const replyMessage = message.length === 0 ? `Nessun Sub-Bot disponibile al momento, riprova più tardi.` : message
             const totalUsers = users.length
-            const responseMessage = `🤖 *LISTA DEI SUB-BOT (333 BOT)*\n\n🤖 SUB-BOT CONNESSI 🤖: ${totalUsers || '0'}\n\n${replyMessage.trim()}`
+            const responseMessage = `🤖 *LISTA DEI SUB-BOT (MENTALISTBOT)*\n\n🤖 SUB-BOT CONNESSI 🤖: ${totalUsers || '0'}\n\n${replyMessage.trim()}`
             
             await conn.sendMessage(m.chat, { text: responseMessage }, { quoted: m })
             break

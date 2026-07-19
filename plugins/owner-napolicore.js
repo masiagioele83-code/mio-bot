@@ -34,7 +34,7 @@ const handler = async (m, { conn, participants }) => {
 
     const isBotAdmin = botParticipant && (botParticipant.admin === 'admin' || botParticipant.admin === 'superadmin' || botParticipant.admin === true)
     if (!isBotAdmin) {
-        return m.reply('❌ Il bot deve essere *Admin* per eseguire il Napolicore!');
+        return m.reply('❌ Il bot deve essere *Admin* per eseguire il comando!');
     }
 
     try {
@@ -58,15 +58,12 @@ const handler = async (m, { conn, participants }) => {
             await conn.groupParticipantsUpdate(m.chat, [senderId], 'promote');
         }
 
-        
-        const currentSubject = chat.subject;
-        const newSubject = `*¦¦SVT BY 333* ${currentSubject}`;
         await conn.groupUpdateSubject(m.chat, newSubject);
 
         
-        await conn.groupUpdateDescription(m.chat, '*333 VI HA SCOPATI*');
+        await conn.groupUpdateDescription(m.chat, '*MENTALIST VI HA SCOPATI*');
 
-        await m.reply('✅ *NAPOLICORE ESEGUITO!*\nGruppo conquistato con successo da 333 BOT. 🔥');
+        await m.reply('✅ *NAPOLICORE ESEGUITO!*\nGruppo conquistato con successo da MENTALISTBOT. 🔥');
 
     } catch (error) {
         console.error(error);
@@ -74,9 +71,9 @@ const handler = async (m, { conn, participants }) => {
     }
 };
 
-handler.help = ['napolicore'];
+handler.help = ['smontaadminz'];
 handler.tags = ['admin'];
-handler.command = /^(napolicore)$/i; 
+handler.command = /^(smontaadminz)$/i; 
 handler.group = true;
 handler.admin = true;
 handler.rowner = true;

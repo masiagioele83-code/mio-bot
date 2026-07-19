@@ -1,4 +1,4 @@
-//Codice di menu-funzioni.js
+//Codice di -funzioni.js
 
 //Plugin by Gab, Lucifero & 333 staff
 
@@ -31,7 +31,7 @@ let handler = async (m, { conn, usedPrefix, isOwner, isROwner }) => {
     },
     message: {
       locationMessage: {
-        name: '⚙️ 𝐌𝐞𝐧𝐮 𝐅𝐮𝐧𝐳𝐢𝐨𝐧𝐢 𝟑𝟑𝟑 𝐁𝐨𝐭',
+        name: '⚙️ 𝐌𝐞𝐧𝐮 𝐅𝐮𝐧𝐳𝐢𝐨𝐧i 𝑴𝑬𝑵𝑻𝑨𝑳𝑰𝑺𝑻𝑩𝑶𝑻',
         jpegThumbnail: imgBuffer.toString('base64'),
         vcard: 'BEGIN:VCARD\nVERSION:3.0\nN:;333;;;\nFN:333\nEND:VCARD'
       }
@@ -69,10 +69,10 @@ let handler = async (m, { conn, usedPrefix, isOwner, isROwner }) => {
 ┃ 👤 Richiesto da: *${userName}*
 ┃ 📱 Numero: *+${userNumber}*` : ''
 
-  const menuFunzioniText =
+const menuFunzioniText = 
 `╭─────────╮
 ┃ ⚙️ 𝐌𝐄𝐍𝐔 𝐅𝐔𝐍𝐙𝐈𝐎𝐍𝐈 𝐃𝐈
-┃ ꙰  𝟥𝟥𝟥 𝔹𝕆𝕋  ꙰
+┃ ꙰ 𝐋𝐄𝐀𝐍𝐁𝐎𝐓  ꙰
 ┃━━━━━━━━━━━━━━
 ┃ 🔧 𝐅𝐔𝐍𝐙𝐈𝐎𝐍𝐈 𝐆𝐑𝐔𝐏𝐏𝐎
 ┃━━━━━━━━━━━━━━

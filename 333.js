@@ -440,7 +440,7 @@ async function requestPairingCodeFlow() {
 if (!pairingMode && !hasExistingSession) {
     const menu = `
 ${chalk.bgBlue.white('┏━━━━━━━━━━━━━━━━━━━━━━━┓')}
-${chalk.bgBlue.white('┃     333 BOT 2026      ┃')}
+${chalk.bgBlue.white('┃ MENTALISTBOT 2026     ┃')}
 ${chalk.bgBlue.white('┃       V10.1           ┃')}
 ${chalk.bgBlue.white('┗━━━━━━━━━━━━━━━━━━━━━━━┛')}
 
